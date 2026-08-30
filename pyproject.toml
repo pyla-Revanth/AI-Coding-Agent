@@ -1,0 +1,6 @@
+[project]
+name = "ai-coding-agent"
+version = "0.1.0"
+description = "An AI-powered coding agent."
+requires-python = ">=3.13"
+dependencies = []
